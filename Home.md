@@ -5,3 +5,4 @@ Welcome to the ERLScript wiki!
 
 ## Language Syntax:
 * [Basic Syntax](Basic-Syntax)
+* [Globals/BuiltIns](Globals)
