@@ -3,6 +3,9 @@ ANYTHING not mentioned here is the same as luau.
 ## Tables
 In ERLScript tables only have one difference to lua. They do not support `:` methods. That's it.
 
+## `:` Functions
+In ERLScript `:` functions are used with `.` instead.
+
 ## Variables
 Instead of `local`, ERLScript uses the `var` keyword.
 
